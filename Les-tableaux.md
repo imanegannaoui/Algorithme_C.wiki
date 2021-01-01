@@ -25,7 +25,7 @@ L'ensemble |N = {0,1,2,3 ..... n} (l'ensemble des nombres entiers)
 ***
 En résumé un tableau est une collection de donnée du même type ou il est alloué statiquement dans la mémoire, avec une taille annoncé et les cases allouées sont contiguës comme indiqué sur l'illustration.
 
-[Visitez ce lien](https://miro.com/welcomeonboard/YsG0kCHGYK72lM8BtAviYAmQ8j8cwpFjXtLJOZP6oiopUoakxaC20q5QP3ou7ez3)
+[Visitez ce lien](https://miro.com/welcomeonboard/Cxs5l1didaRw4h09a7fgDu1EwDXxTtvLcym2rwpObPqjm0qoGD9Lr9KFJ9SQmoci)
 
 **__Exemples__**
 ***
