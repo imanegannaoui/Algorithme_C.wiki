@@ -62,7 +62,7 @@ On a 4 types de fonctions en C, chaque fonction à ses particularités et le ré
 
 Pour ne pas confondre le type avec l'élément de retour, l'élément de retour peut être un tableau des entiers, un entier ou un double comme il peut etre un tableau des chaines de caractères, ce qui veut dire que l'élément et le type c'est tout à fait diffèrent  
 
-[Visitez ce lien pour plus d'informations sur les types de fonctions](https://miro.com/welcomeonboard/8HheW5IypJHmaOZEtmIctso3G9cG24IZokGXcqImyhJQRF7GmLGaiUQcpEpq050A)
+[Visitez ce lien pour plus d'informations sur les types de fonctions](https://miro.com/welcomeonboard/N2MNkq992n46QJ3sHLMUpJi6acJSD2UB8IME2hK7cvFMOk10h9yoSVFrAI32w4Dh)
 
 **__Exemples__** : 
 ***
