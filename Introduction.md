@@ -2,7 +2,7 @@
 
 Pour suivre la documentation d'une manière efficace vous allez avoir besoin des outils suivant : 
 
-1. CodeBlocks IDE.
+1. Dev C++ / CodeBlocks IDE.
 2. Agile Board (Miro trello ou Github Kanban)
 
 ### Mot clés : 
