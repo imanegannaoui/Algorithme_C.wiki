@@ -103,7 +103,7 @@ Un petit rappel sur les portes logiques et les opérations de comparaison :
 
 Enfin les structures de contrôle peuvent être interprétés comme une arbre de décision 
 
-🏷️  [Arbre de décision simple](https://miro.com/welcomeonboard/6Gz47NncAh8vFKG0mjfDuNnfjwKOG3uPv2uF74GkrrTjNruDeiYk3orINAoTSo9x) 
+🏷️  [Arbre de décision simple](https://miro.com/welcomeonboard/EfPeKMQThQY4BOgjvviuIAplzgS6XYoHJStnGuIp33fJu5XzatW5CcKwxPOND6cU) 
 
 
 ### Switch Case :
